@@ -1,24 +1,35 @@
-# 💫 About Me:
-Hi there, I’m Simon !<br>I’m a passionate developer focused on building clean, functional, and efficient code. I love exploring new technologies and solving complex problems one commit at a time. I study in France, in a branch called MMI.<br>🔭 Currently working on: upgrading my portfolio<br>🌱 Learning: Symfony and Angular<br>💬 Ask me about: JAVA<br>I believe that great software is built through collaboration and continuous learning. My repositories reflect my journey through different stacks and my commitment to open-source.<br>I'd rather spend more time to have a clean code than have a sloppy code.<br>
+# Simon Vialelle
 
+**Back-End & Application Developer** — CS & Web Development Student (BUT MMI) · Apprentice at PCM · Freelancer
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sim.vll) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/simonvialelle) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:simon.vialelle@gmail.com) 
+Focused on building structured web applications, REST APIs, and clean relational databases. I prioritize maintainable architecture, strict typing, and readable code over quick hacks.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white) ![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Fightingoold&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Fightingoold&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Fightingoold&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Fightingoold&theme=monokai&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Fightingoold&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[![Portfolio](https://img.shields.io/badge/Portfolio-simonvialelle.fr-111111?style=flat-square)](https://simonvialelle.fr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Simon_Vialelle-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/simonvialelle)
+[![Email](https://img.shields.io/badge/Email-simon.vialelle@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:simon.vialelle@gmail.com)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Fightingoold&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Current Focus
+- **Apprenticeship (PCM):** Developing and maintaining internal business applications (back-end architecture, ORM modeling, SQL Server integration).
+- **Full-Stack Engineering:** Building decoupled architectures combining **Symfony** REST APIs and **Angular** front-ends.
+- **Freelance:** Designing and deploying custom web solutions for clients.
+
+---
+
+### Core Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Back-End** | `PHP 8` · `Symfony` · `Doctrine ORM` · `Java` · `Node.js` · `Python` · `REST API` · `JWT` |
+| **Front-End** | `TypeScript` · `Angular` · `JavaScript (ES6+)` · `HTML5` · `CSS3` · `Tailwind CSS` |
+| **Databases** | `Microsoft SQL Server` · `PostgreSQL` · `MySQL` · `SQLite` · `Merise / UML` |
+| **DevOps & Tools** | `Git` · `GitLab` · `GitHub` · `Docker` · `IIS` · `Apache` · `Postman` |
+| **UI & Design** | `Figma` · `Affinity Suite` |
+
+---
+
+### Engineering Principles
+- **Architecture first:** Separation of concerns, clean MVC/API patterns, and normalized database schemas before writing business logic.
+- **Reproducibility:** Containerized environments with Docker and documented setups.
+- **Continuous improvement:** Refactoring legacy code, enforcing code formatting, and keeping dependencies minimal.
