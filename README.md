@@ -5,7 +5,7 @@
 Focused on building structured web applications, REST APIs, and clean relational databases. I prioritize maintainable architecture, strict typing, and readable code over quick hacks.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-simonvialelle.fr-111111?style=flat-square)](https://simonvialelle.fr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Simon_Vialelle-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/simonvialelle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Simon_Vialelle-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/simon-vialelle)
 [![Email](https://img.shields.io/badge/Email-simon.vialelle@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:simon.vialelle@gmail.com)
 
 ---
